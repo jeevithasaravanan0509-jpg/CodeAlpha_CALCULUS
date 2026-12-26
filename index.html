@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f0e7">
+    <title>CALCULUS — Numbers, with clarity.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="#">
+        <span class="brand-mark">C.</span>
+        <span>CALCULUS<small>THE EVERYDAY MATH STUDIO</small></span>
+    </a>
+
+    <nav>
+        <button class="nav-link active" data-page="studio">Studio</button>
+        <button class="nav-link" data-page="journal">Journal</button>
+        <button class="nav-link" data-page="compare">Compare</button>
+    </nav>
+
+    <div class="top-note"><span></span> YOUR SPACE TO CALCULATE</div>
+</header>
+
+<main>
+    <section class="page active" id="studio">
+        <div class="intro">
+            <div>
+                <p class="eyebrow">01 / CALCULATION STUDIO</p>
+                <h1>Numbers,<br><em>with clarity.</em></h1>
+                <p class="intro-text">A thoughtful space for everyday calculations.<br>Less clutter. More clarity.</p>
+            </div>
+            <div class="edition">
+                <span>EST. 2026</span>
+                <strong>01</strong>
+                <span>THE DAILY EDITION</span>
+            </div>
+        </div>
+
+        <div class="workspace">
+            <div class="calculator-panel">
+                <div class="panel-heading">
+                    <span>THE CALCULATOR</span>
+                    <span class="live-indicator">● READY</span>
+                </div>
+
+                <div class="display">
+                    <div class="display-label">YOUR EXPRESSION</div>
+                    <div id="expression" class="expression">0</div>
+                    <div class="answer-area">
+                        <span>RESULT</span>
+                        <strong id="result">0</strong>
+                    </div>
+                </div>
+
+                <div class="keypad">
+                    <button class="key utility" data-action="clear">AC</button>
+                    <button class="key utility" data-action="delete">DEL</button>
+                    <button class="key utility" data-action="percent">%</button>
+                    <button class="key operator" data-value="/">÷</button>
+
+                    <button class="key" data-value="7">7</button>
+                    <button class="key" data-value="8">8</button>
+                    <button class="key" data-value="9">9</button>
+                    <button class="key operator" data-value="*">×</button>
+
+                    <button class="key" data-value="4">4</button>
+                    <button class="key" data-value="5">5</button>
+                    <button class="key" data-value="6">6</button>
+                    <button class="key operator" data-value="-">−</button>
+
+                    <button class="key" data-value="1">1</button>
+                    <button class="key" data-value="2">2</button>
+                    <button class="key" data-value="3">3</button>
+                    <button class="key operator" data-value="+">+</button>
+
+                    <button class="key utility" data-action="sign">+/−</button>
+                    <button class="key" data-value="0">0</button>
+                    <button class="key" data-value=".">.</button>
+                    <button class="key equals" data-action="equals">=</button>
+                </div>
+
+                <div class="calculator-footer">
+                    <span>PRECISION IN EVERY STEP</span>
+                    <span>⌨ KEYBOARD ENABLED</span>
+                </div>
+            </div>
+
+            <aside class="insight-panel">
+                <div class="side-heading">YOUR WORKSPACE <span>✳</span></div>
+
+                <div class="insight-card">
+                    <p class="eyebrow">LATEST RESULT</p>
+                    <strong id="latest-result">—</strong>
+                    <p>Your most recent calculation.</p>
+                </div>
+
+                <div class="insight-card">
+                    <p class="eyebrow">CALCULATIONS TODAY</p>
+                    <strong id="today-count">0</strong>
+                    <p>Keep your numbers organized.</p>
+                </div>
+
+                <div class="steps-card">
+                    <p class="eyebrow">HOW IT WORKS</p>
+                    <div id="steps">Your calculation steps will appear here after you calculate.</div>
+                </div>
+
+                <button class="text-button" data-page="journal">EXPLORE YOUR JOURNAL ↗</button>
+            </aside>
+        </div>
+    </section>
+
+    <section class="page" id="journal">
+        <div class="section-intro">
+            <p class="eyebrow">02 / YOUR RECORD</p>
+            <h1>The calculation<br><em>journal.</em></h1>
+            <p>Every result has a place. Revisit, reuse and keep track of your work.</p>
+        </div>
+
+        <div class="journal-toolbar">
+            <div>
+                <span class="eyebrow">YOUR HISTORY</span>
+                <h2>Recent calculations</h2>
+            </div>
+            <button id="clear-history" class="outline-button">CLEAR JOURNAL</button>
+        </div>
+
+        <div id="history-list" class="history-list">
+            <div class="empty-state">Your journal is waiting for its first calculation.</div>
+        </div>
+    </section>
+
+    <section class="page" id="compare">
+        <div class="section-intro">
+            <p class="eyebrow">03 / SIDE BY SIDE</p>
+            <h1>Put numbers<br><em>in perspective.</em></h1>
+            <p>Select saved calculations and compare their results.</p>
+        </div>
+
+        <div class="compare-panel">
+            <div class="compare-heading">
+                <div>
+                    <p class="eyebrow">COMPARISON WORKSPACE</p>
+                    <h2>Choose your numbers.</h2>
+                </div>
+                <span id="compare-count">0 SELECTED</span>
+            </div>
+
+            <div id="compare-options" class="compare-options">
+                <p class="empty-state">Complete some calculations first. They will appear here.</p>
+            </div>
+
+            <div id="comparison-result" class="comparison-result">
+                Select at least two calculations to compare.
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <span>CALCULUS © 2026</span>
+    <span>BUILT WITH LOGIC & CURIOSITY.</span>
+    <span>CODEALPHA PROJECT</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
